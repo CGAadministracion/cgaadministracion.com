@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CGA Administración</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">
+        <img src="https://i.imgur.com/rkd2kEr.png" alt="CGA Administración">
+    </div>
+
+    <div class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#video">Video</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#video">Video</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+</nav>
+
+<section class="hero" id="inicio">
+
+    <video class="video-bg" autoplay muted loop playsinline>
+        <source src="https://i.imgur.com/lFoxtR4.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="hero-container">
+
+        <div class="hero-logo">
+            <img src="https://i.imgur.com/rkd2kEr.png" alt="CGA Administración">
+        </div>
+
+        <div class="hero-text">
+            <small>ADMINISTRACIÓN PROFESIONAL DE CONDOMINIOS</small>
+
+            <h1>
+                AUMENTAMOS<br>
+                TU <span>PLUSVALÍA</span>
+            </h1>
+
+            <p>
+                Soluciones integrales para condominios residenciales con transparencia,
+                supervisión operativa, tecnología y atención personalizada.
+            </p>
+
+            <a href="#contacto" class="btn">SOLICITAR COTIZACIÓN</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="servicios">
+    <div class="section-title">
+        <small>NUESTROS SERVICIOS</small>
+        <h2>Soluciones que generan valor</h2>
+    </div>
+
+    <div class="services">
+
+        <div class="card">
+            <i class="fa-solid fa-building"></i>
+            <h3>Administración Integral</h3>
+            <p>Gestión profesional para condominios residenciales y corporativos.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>Gestión Financiera</h3>
+            <p>Control de cuotas, presupuestos, reportes y transparencia total.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-users-gear"></i>
+            <h3>Supervisión Operativa</h3>
+            <p>Coordinación de seguridad, limpieza, jardinería y mantenimiento.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-file-signature"></i>
+            <h3>Asambleas y Acuerdos</h3>
+            <p>Organización, seguimiento y formalización de acuerdos condominales.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-headset"></i>
+            <h3>Atención Ejecutiva</h3>
+            <p>Comunicación profesional y atención personalizada a condóminos.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Seguridad y Control</h3>
+            <p>Supervisión de protocolos, accesos, proveedores y áreas comunes.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="nosotros">
+    <div class="about">
+
+        <div class="about-box">
+            <h2>Experiencia, compromiso y excelencia.</h2>
+
+            <p>
+                En CGA Administración trabajamos con una visión moderna y estratégica,
+                brindando servicios administrativos de alto nivel para condominios.
+            </p>
+
+            <p>
+                Nuestro compromiso es optimizar recursos, fortalecer la transparencia,
+                mejorar la convivencia y aumentar la plusvalía de cada desarrollo.
+            </p>
+
+            <a href="#contacto" class="btn">CONOCER MÁS</a>
+        </div>
+
+        <div class="about-img"></div>
+
+    </div>
+</section>
+
+<section id="video">
+
+    <div class="section-title">
+        <small>CONOCE CGA ADMINISTRACIÓN</small>
+        <h2>Nuestra presentación</h2>
+    </div>
+
+    <div class="video-content">
+
+        <div class="video-player">
+            <video controls preload="metadata" poster="https://i.imgur.com/rkd2kEr.png">
+                <source src="https://i.imgur.com/lFoxtR4.mp4" type="video/mp4">
+                Tu navegador no soporta video.
+            </video>
+        </div>
+
+        <div class="video-info">
+
+            <h2>Transformamos la administración en resultados.</h2>
+
+            <p>
+                En CGA Administración creemos que un condominio bien administrado
+                genera tranquilidad, incrementa la plusvalía y mejora la calidad de vida.
+            </p>
+
+            <div class="beneficio">
+                <i class="fa-solid fa-building"></i>
+                <div>
+                    <h3>Administración Integral</h3>
+                    <p>Control total de la operación y administración.</p>
+                </div>
+            </div>
+
+            <div class="beneficio">
+                <i class="fa-solid fa-chart-line"></i>
+                <div>
+                    <h3>Transparencia Financiera</h3>
+                    <p>Reportes claros y rendición de cuentas permanente.</p>
+                </div>
+            </div>
+
+            <div class="beneficio">
+                <i class="fa-solid fa-users"></i>
+                <div>
+                    <h3>Atención Personalizada</h3>
+                    <p>Comunicación directa con residentes y comités.</p>
+                </div>
+            </div>
+
+            <a href="#contacto" class="btn">SOLICITAR COTIZACIÓN</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+    <div class="stats">
+
+        <div class="stat">
+            <h2>100%</h2>
+            <p>Transparencia</p>
+        </div>
+
+        <div class="stat">
+            <h2>24/7</h2>
+            <p>Atención y seguimiento</p>
+        </div>
+
+        <div class="stat">
+            <h2>+15</h2>
+            <p>Años de experiencia</p>
+        </div>
+
+        <div class="stat">
+            <h2>+200</h2>
+            <p>Clientes satisfechos</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contacto">
+    <div class="contact">
+        <div class="contact-grid">
+
+            <div class="contact-info">
+                <h2>Hablemos de tu condominio</h2>
+
+                <p>
+                    Agenda una cotización personalizada y descubre cómo podemos ayudarte
+                    a mejorar la administración de tu desarrollo.
+                </p>
+
+                <p><i class="fa-solid fa-phone"></i> +52 55 3034 6889</p>
+                <p><i class="fa-solid fa-envelope"></i> contactocga@gmail.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> Ciudad de México</p>
+            </div>
+
+            <form>
+                <input type="text" placeholder="Nombre completo">
+                <input type="email" placeholder="Correo electrónico">
+                <input type="text" placeholder="Teléfono">
+                <textarea placeholder="Escribe tu mensaje"></textarea>
+                <button class="btn">ENVIAR MENSAJE</button>
+            </form>
+
+        </div>
+    </div>
+</section>
+
+<a class="whatsapp" href="https://wa.me/525530346889" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<footer>
+    © 2026 CGA Administración — Todos los derechos reservados.
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
